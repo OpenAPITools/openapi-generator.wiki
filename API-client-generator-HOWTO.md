@@ -93,11 +93,13 @@ typescript-node
 ```
 
 For command line usage, use `-l` to specify the API client. e.g.
-```
+
+```bash
 git clone https://github.com/openapitools/openapi-generator.git
-cd swagger-codegen
+cd openapi-generator
 mvn clean install
 java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
--i modules/openapi-generator/src/test/resources/2_0/petstore.yaml -l jaxrs-cxf-client \
--o /var/tmp/openapi-generator/jaxrs-cxf-client
+  -i modules/openapi-generator/src/test/resources/2_0/petstore.yaml \
+  -l jaxrs-cxf-client \
+  -o /var/tmp/openapi-generator/jaxrs-cxf-client
 ``` 
