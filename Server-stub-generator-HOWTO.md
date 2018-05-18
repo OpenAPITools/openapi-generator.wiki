@@ -361,28 +361,38 @@ java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generat
 
 ## List of server frameworks supported by OpenAPI Generator
 
-```
-aspnet5 (deprecated and replaced by aspnetcore)
-aspnetcore
-python-flask
-jaxrs
-jaxrs-cxf
-jaxrs-resteasy
-jaxrs-spec
-jaxrs-cxf-cdi
-inflector
-nancyfx
-nodejs-server
-scalatra
-silex-PHP
-sinatra
-rails5
-slim
-spring
-haskell
-lumen
-go-server
-erlang-server
-undertow
-msf4j
-```
+- ada-server
+- aspnetcore
+- cpp-pistache-server
+- cpp-restbed-server
+- csharp-nancyfx
+- erlang-server
+- go-server
+- haskell
+- java-inflector
+- java-msf4j
+- java-pkmst
+- java-play-framework
+- java-undertow-server
+- java-vertx
+- jaxrs-cxf
+- jaxrs-cxf-cdi
+- jaxrs-jersey
+- jaxrs-resteasy
+- jaxrs-resteasy-eap
+- jaxrs-spec
+- kotlin-server
+- nodejs-server
+- php-lumen
+- php-silex
+- php-slim
+- php-symfony
+- php-ze-ph
+- python-flask
+- ruby-on-rails
+- ruby-sinatra
+- rust-server
+- scala-finch
+- scala-lagom-server
+- scalatra
+- spring
