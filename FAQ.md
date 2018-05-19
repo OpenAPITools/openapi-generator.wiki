@@ -49,7 +49,7 @@ Ref: https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#ta
 
 ### How to import Java objects that are not defined as a model in the OpenAPI v2 or v3 spec?
 
-Please refer to https://github.com/openapitools/openapi-generator#bringing-your-own-models
+Please refer to the ["Bringing your own models" in the "Customization" guide](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/customization.md#bringing-your-own-models)
 
 ### Is there a way to disable certificate verification?
 
