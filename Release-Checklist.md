@@ -12,6 +12,7 @@
 
 - update core, parser versions (e.g. [#4889](https://github.com/swagger-api/swagger-codegen/pull/4889)), if needed
 - push the JAR to maven repository (automatically done by the CI)
+- push the Docker images to DockerHub.com (automatically done by the CI)
 
 ## After Release
 
