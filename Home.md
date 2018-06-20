@@ -1,3 +1,5 @@
+Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
+
 To file a PR or issue, please read [Guidelines for Contributing](https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md)
 
 To add a generator for another language, a good starting point is ["How to add a generator for a new language or framework"](https://github.com/openapitools/openapi-generator/wiki/How-to-add-a-generator-for-a-new-language-or-framework)
