@@ -8,7 +8,7 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 
 | *CI* | *Config* | *Tests covered* |
 |------|----------|-----------------|
-| Travis | [.travis.yml](https://github.com/openapitools/openapi-generator/blob/master/.travis.yml) | Ruby, Swift, Swift3, Swift4, ObjC, JavaScript, PHP, Python, TypeScript, Haskell, C++ |
+| Travis | [.travis.yml](https://github.com/openapitools/openapi-generator/blob/master/.travis.yml) | Ruby, Swift, Swift3, Swift4, ObjC, JavaScript, PHP, Python, TypeScript, Haskell, C++, Elm, Groovy |
 | Shippable | [shippable.yml](https://github.com/openapitools/openapi-generator/blob/master/shippable.yml) | Mustache templates, Elixir, Erlang (client, server) |
 | AppVeyor | [appveyor.yml](https://github.com/openapitools/openapi-generator/blob/master/appveyor.yml) | C# (clients)|
 | CircleCI | [circle.yml](https://github.com/openapitools/openapi-generator/blob/master/circle.yml) | Go, TypeScript Angular6, Clojure, Java (clients, servers), Scala, Kotlin with JDK7, JDK8 |
