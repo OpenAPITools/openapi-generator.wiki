@@ -18,11 +18,13 @@
      -  to remove the SNAPSHOT version 
      -  to update the OpenAPI Generator Online's Dockerfile to use the stable version.
   - to disable bin/ensure-up-to-date.sh in shippable for the time being.
-  - mention the coming release in the docs (example commit [9056c1e5e3](https://github.com/OpenAPITools/openapi-generator/pull/588/commits/9056c1e5e3f8bac515e676a4d8ebed0f0d4dc85b)):
+  - mention the coming release in the docs (`bin/utils/release_version_update_docs.sh 3.0.2 3.0.3` can be used -- example commit [9056c1e5e3](https://github.com/OpenAPITools/openapi-generator/pull/588/commits/9056c1e5e3f8bac515e676a4d8ebed0f0d4dc85b)):
      - update root `README.md`: (e.g. [167b2f5](https://github.com/openapitools/openapi-generator/commit/167b2f59b811ba6780976a6e6764c1edf75a30f7), [1029b69](https://github.com/openapitools/openapi-generator/commit/1029b692e5fcfc2600433a85613ba42e2646826d))
        - Update the release table
        - mention the last released version in Section "1.3 - Download JAR" 
      - update OpenAPI Generator Maven Plugin README (`modules/openapi-generator-maven-plugin/README.md`): mention the last release version in the xml snippet `<version>..</version>` (e.g. [9c79297]( https://github.com/openapitools/openapi-generator/commit/9c79297d6a073790a90b6efedd32e8bebd177828))
+     - update version in the Maven Examples (`modules/openapi-generator-maven-plugin/examples/java-client.xml`, 
+`modules/openapi-generator-maven-plugin/examples/non-java-invalid-spec.xml` and `modules/openapi-generator-maven-plugin/examples/non-java.xml`)
      - update OpenAPI Generator Gradle Plugin README (`modules/openapi-generator-gradle-plugin/README.adoc`): mention the last release version in the `dependencies` section.
      - update the Gradle Example Plugin README (`modules/openapi-generator-gradle-plugin/samples/local-spec/README.md`): update `-PopenApiGeneratorVersion` in the `bash` snippet
 
