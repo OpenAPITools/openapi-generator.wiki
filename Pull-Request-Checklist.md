@@ -59,7 +59,9 @@ Exception to the rule:
 
 Use the "Squash and merge" option:
 
-<img width="300" alt="GitHub usage" src="https://user-images.githubusercontent.com/1222165/38855163-06c8e4f2-4223-11e8-970b-71f7d3cf3d07.png">
+<img width="300" alt="GitHub usage" src="https://user-images.githubusercontent.com/1222165/38855163-06c8e4f2-4223-11e8-970b-71f7d3cf3d07.png">.
+
+This is enforced with per [GitHub settings](https://help.github.com/articles/configuring-commit-squashing-for-pull-requests/).
 
 The history looks more clean with this option
 
