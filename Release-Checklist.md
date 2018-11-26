@@ -86,6 +86,10 @@ Checking openapi-generator-cli docker ... [OK]
 * update Homebrew formula to use the latest version, e.g. https://github.com/Homebrew/homebrew-core/pull/29164/commits/21c808cf733d42581e1a4a096828c1996ca314e2
 * ~~update https://generator.swagger.io to run the latest version of OpenAPI Generator~~
 * close the released milestone (see [milestones](https://github.com/openapitools/openapi-generator/milestones) view)
+* after the JAR has been published to the Maven repo, update "openapi-generator-cli"
+  - git clone https://github.com/OpenAPITools/openapi-generator-cli
+  - npm login
+  - npm run build:new && npm run publish
 
 * Announcements:
   - use Twitter account "oas_generator" to announce the new release
