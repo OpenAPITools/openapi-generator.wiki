@@ -69,8 +69,8 @@ cd openapi-generator
 mvn clean package
 java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l lumen \
-  -o samples/server/petstore/lumen
+  -l php-lumen \
+  -o samples/server/petstore/php-lumen
 ```
 
 ### PHP Slim
@@ -81,8 +81,8 @@ cd openapi-generator
 mvn clean package
 java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l slim \
-  -o samples/server/petstore/slim
+  -l php-slim \
+  -o samples/server/petstore/php-slim
 ```
 
 ### PHP Silex
@@ -94,7 +94,7 @@ mvn clean package
 java -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l php-silex \
-  -o samples/server/petstore/silex
+  -o samples/server/petstore/php-silex
 ```
 
 ### Python Flask (Connexion)
