@@ -10,7 +10,7 @@ To obtain a list of variables (tags) available in the mustache template. Please 
 ```
 java -DdebugModels -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l csharp \
+  -g csharp \
 ```
 and here is part of the output:
 ```
@@ -43,7 +43,7 @@ For operation (resource) templates, please use `debugOperations` instead:
 ```
 java -DdebugOperations -jar modules/openapi-generator-cli/target/openapi-generator-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l csharp \
+  -g csharp \
 ```
 Here is part of the result
 ```
