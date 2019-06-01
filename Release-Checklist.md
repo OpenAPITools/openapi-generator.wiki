@@ -23,7 +23,7 @@
        - mention the last released version in Section "1.3 - Download JAR" 
      - update OpenAPI Generator Maven Plugin README (`modules/openapi-generator-maven-plugin/README.md`): mention the last release version in the xml snippet `<version>..</version>` (e.g. [9c79297]( https://github.com/openapitools/openapi-generator/commit/9c79297d6a073790a90b6efedd32e8bebd177828))
      - update version in the Maven Examples (`modules/openapi-generator-maven-plugin/examples/java-client.xml`, 
-`modules/openapi-generator-maven-plugin/examples/non-java-invalid-spec.xml` and `modules/openapi-generator-maven-plugin/examples/non-java.xml`)
+`modules/openapi-generator-maven-plugin/examples/non-java-invalid-spec.xml`, `modules/openapi-generator-maven-plugin/examples/non-java.xml` and `modules/openapi-generator-maven-plugin/examples/multi-module/java-client/pom.xml`)
      - update OpenAPI Generator Gradle Plugin README (`modules/openapi-generator-gradle-plugin/README.adoc`): mention the last release version in the `dependencies` section.
      - update the Gradle Example Plugin README (`modules/openapi-generator-gradle-plugin/samples/local-spec/README.md`): update `-PopenApiGeneratorVersion` in the `bash` snippet
 
