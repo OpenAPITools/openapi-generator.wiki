@@ -86,6 +86,7 @@ Checking openapi-generator-cli docker ... [OK]
 * after the JAR has been published to the Maven repo, update "openapi-generator-cli"
   - git clone https://github.com/OpenAPITools/openapi-generator-cli
   - npm login
+  - npm install
   - npm version patch && npm run build:all && npm run publish
 
 * Announcements:
