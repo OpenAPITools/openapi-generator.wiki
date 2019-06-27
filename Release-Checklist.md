@@ -91,6 +91,11 @@ Checking openapi-generator-cli docker ... [OK]
   - npm install
   - npm version patch && npm run build:all && npm run publish
 
+* update online generator to use the latest stable version
+  - login to api.openapi-generator.tech
+  - download latest stable JAR
+  - restart the service
+
 * Announcements:
   - use Twitter account "oas_generator" to announce the new release
   - gitter channel
