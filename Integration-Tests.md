@@ -12,7 +12,7 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 | Shippable | [shippable.yml](https://github.com/openapitools/openapi-generator/blob/master/shippable.yml) | Mustache templates, Elixir, Erlang (client, server) |
 | AppVeyor | [appveyor.yml](https://github.com/openapitools/openapi-generator/blob/master/appveyor.yml) | C# (clients)|
 | CircleCI | [circle.yml](https://github.com/openapitools/openapi-generator/blob/master/circle.yml) | Go, TypeScript Angular6, Clojure, Java (clients, servers), Scala, Kotlin with JDK7, JDK8 |
-
+| drone.io | [.drone.yml](https://github.com/openapitools/openapi-generator/blob/master/CI/.drone.yml) | JDK11 test |
 
 ## How to add integration tests for new Petstore samples?
 
