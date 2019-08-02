@@ -12,6 +12,11 @@
 
 ## GENERAL
 
+### Is there a chat room to discuss OpenAPI Generator?
+
+Yes, please join our [Slack workspace](https://join.slack.com/t/openapi-generator/shared_invite/enQtNzAyNDMyOTU0OTE1LTY5ZDBiNDI5NzI5ZjQ1Y2E5OWVjMjZkYzY1ZGM2MWQ4YWFjMzcyNDY5MGI4NjQxNDBiMTlmZTc5NjY2ZTQ5MGM) and here is the [code of conduct](https://github.com/OpenAPITools/openapi-generator/blob/master/CODE_OF_CONDUCT.md) covering this project including the chat room. 
+
+
 ### How long does it take to release a stable version (e.g. 3.0.5 => 3.0.6)?
 
 For tiny release (e.g. 3.0.5 to 3.0.6), we plan to do it on a weekly basis. 
