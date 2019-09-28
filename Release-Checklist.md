@@ -100,4 +100,6 @@ Checking openapi-generator-cli docker ... [OK]
 
 * Announcements:
   - use Twitter account "oas_generator" to announce the new release
-  - gitter channel
+  - Reddit
+  - Hacker News
+  - Slack workspace
