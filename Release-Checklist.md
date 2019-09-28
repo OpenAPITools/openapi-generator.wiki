@@ -1,6 +1,6 @@
 ## Before Release
 
-- Add a quick announcement on the Gitter channel (one day before)
+- Add a quick announcement on the Slack channel one day before (optional)
 
 - Update dependencies if needed (swagger-core, swagger-parser versions...). (e.g. [#4889](https://github.com/swagger-api/swagger-codegen/pull/4889)). If you change this, please performs some tests to ensure that nothing is broken after the update.
 - Review [milestones](https://github.com/openapitools/openapi-generator/milestones) to ensure there are no outstanding issues/PRs that need to be urgently addressed before the release.
