@@ -98,6 +98,9 @@ Checking openapi-generator-cli docker ... [OK]
   - download latest stable JAR
   - restart the service
 
+* update sbt-openapi-generator to use the latest stable version
+  - Sample PR: https://github.com/upstart-commerce/sbt-openapi-generator/pull/3
+
 * Announcements:
   - use Twitter account "oas_generator" to announce the new release
   - Reddit
