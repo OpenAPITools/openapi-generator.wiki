@@ -13,7 +13,7 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 | AppVeyor | [appveyor.yml](https://github.com/openapitools/openapi-generator/blob/master/appveyor.yml) | C# (clients)|
 | CircleCI | [circle.yml](https://github.com/openapitools/openapi-generator/blob/master/circle.yml) | Go, TypeScript Angular6, Clojure, Java (clients, servers), Scala, Kotlin with JDK7, JDK8, etc |
 | drone.io | [.drone.yml](https://github.com/openapitools/openapi-generator/blob/master/CI/.drone.yml) | JDK11 test, OCaml client, etc |
-| bitrise.io | [bitrise.yml](https://github.com/openapitools/openapi-generator/blob/master/CI/bitrise.yml) | Swift 4 |
+| bitrise.io | [bitrise.yml](https://github.com/openapitools/openapi-generator/blob/master/CI/bitrise.yml) | Swift 4, 5 |
 
 ## How to add integration tests for new Petstore samples?
 
