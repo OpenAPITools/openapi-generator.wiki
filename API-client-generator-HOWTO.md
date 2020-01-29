@@ -1,3 +1,8 @@
+> **NOTE**
+> 
+> This page is outdated, and superseded by the full doc site at https://openapi-generator.tech/
+---
+
 Here is a list of API clients available in OpenAPI Generator:
 ```
 ada
