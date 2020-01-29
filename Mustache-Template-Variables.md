@@ -1,3 +1,8 @@
+> **NOTE**
+> 
+> This page is outdated, and superseded by the full doc site at https://openapi-generator.tech/
+---
+
 - [Mustache template variables in the model](#mustache-template-variables-in-the-model)
 - [Mustache template variables in the operation](#mustache-template-variables-in-the-operation)
 - [Usage](#usage)
