@@ -1,3 +1,8 @@
+> **NOTE**
+> 
+> This page is outdated, and superseded by the full doc site at https://openapi-generator.tech/
+---
+
 It's easy to build new templates for codegen!  Here are a few steps you should follow to do so.
 
 First off, the codegen project has transforming logic as well as templates for each generation of code.  The transforming logic lives here:
