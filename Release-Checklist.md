@@ -101,6 +101,9 @@ Checking openapi-generator-cli docker ... [OK]
 * update sbt-openapi-generator to use the latest stable version
   - Sample PR: https://github.com/upstart-commerce/sbt-openapi-generator/pull/3
 
+* update generator-jhipster to use the latest stable version
+  - Ref: https://github.com/jhipster/generator-jhipster/pull/11130
+
 * Announcements:
   - use Twitter account "oas_generator" to announce the new release
   - Reddit
