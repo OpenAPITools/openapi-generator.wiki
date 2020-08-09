@@ -119,3 +119,8 @@ definitions:
           Table comment. This should be most common InnoDB table
 ```
 > :exclamation: There are properties that are not implemented by now(`tblStorageEngine`), but you can see how generator can be enhanced in future.
+
+### Protocol Buffer Schema
+#### x-protobuf-index
+
+For assigning field numbers: https://developers.google.com/protocol-buffers/docs/proto3#assigning_field_numbers
