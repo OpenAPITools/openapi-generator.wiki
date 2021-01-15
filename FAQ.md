@@ -12,6 +12,20 @@
 
 ## GENERAL
 
+### How to sponsor a task (e.g. bug fixes, enhancements, new generators, etc)?
+
+To sponsor a task, simply open an issue with with the details of the task (assuming no similar tasks/issues have been created by other users yet) and specify the amount of sponsorship (e.g. USD$200).
+
+One good way to estimate the sponsorship amount is to roughly estimate the amount of hours needed if you're the one working on this task (e.g. 10 hours) and divide that by 2 (i.e. 5 hours), and multiple that by your man-hour (e.g. USD$100), which will result in $500 for the sponsorship amount.
+
+Here is an example of sponsorship for bug fixes, enhancements in the Rust client generator:
+
+https://github.com/OpenAPITools/openapi-generator/issues/6178
+
+Thank you in advance for your sponsorship to help move the project forward.
+
+[Optional] After you've created an issue with sponsorship, please contact team@openapitools.org so that we can prioritise accordingly. 
+
 ### Is there a chat room to discuss OpenAPI Generator?
 
 Yes, please join our [Slack workspace](https://join.slack.com/t/openapi-generator/shared_invite/enQtNzAyNDMyOTU0OTE1LTY5ZDBiNDI5NzI5ZjQ1Y2E5OWVjMjZkYzY1ZGM2MWQ4YWFjMzcyNDY5MGI4NjQxNDBiMTlmZTc5NjY2ZTQ5MGM) and here is the [code of conduct](https://github.com/OpenAPITools/openapi-generator/blob/master/CODE_OF_CONDUCT.md) covering this project including the chat room. 
