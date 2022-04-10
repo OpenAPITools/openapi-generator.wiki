@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
 
 To file a PR or issue, please read [Guidelines for Contributing](https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md)
