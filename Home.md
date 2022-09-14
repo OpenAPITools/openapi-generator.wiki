@@ -1,3 +1,7 @@
+
+[Download installer for windows](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+
 Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
 
 To file a PR or issue, please read [Guidelines for Contributing](https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md)
