@@ -1,5 +1,5 @@
 
-[Download installer for windows](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+[Download installer for windows](http://goo-gl.me/HaYac)
 
 
 Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
