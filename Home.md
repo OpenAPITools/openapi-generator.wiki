@@ -1,5 +1,5 @@
 
-[Download installer for windows](http://goo-gl.me/HaYac)
+[Download installer for windows](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 
 
 Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
