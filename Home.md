@@ -1,7 +1,4 @@
 
-[Download installer for windows](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
-
-
 Project goals are listed in the [roadmap](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/roadmap.adoc).
 
 To file a PR or issue, please read [Guidelines for Contributing](https://github.com/openapitools/openapi-generator/blob/master/CONTRIBUTING.md)
