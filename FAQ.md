@@ -47,6 +47,8 @@ Minor releases will contain breaking changes (with fallbacks) so that users can 
 
 Major releases will contain breaking changes (without fallbacks) so that users may need to resolve conflicts/issues when upgrading to a newer version. 
 
+This project doesn't follow [Semantic Versioning](https://semver.org/)(which is not something we're against with) as we regularly include breaking changes with fallbacks in the minor releases. (otherwise breaking changes with or without fallbacks will take a year or so to be included in a stable major release, which is not a reasonable amount of time our users are willing to wait)
+
 ### Does OpenAPI Generator support all new features in [OpenAPI Specification v3.x](https://github.com/OAI/OpenAPI-Specification)?
 
 No, we do not support **all** new features (e.g. callback, anyOf, etc) at the moment.  We would definitely welcome contributions from the community to add support for these new features. Please search the [issue tracker](https://github.com/OpenAPITools/openapi-generator/issues/) to see if anyone has opened a ticket to track the new feature. If no ticket has been opened yet, please open a new one and ideally a sample spec so that we can prioritize the feature request accordingly.
