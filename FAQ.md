@@ -310,6 +310,7 @@ mvn integration-test
 ### Which Swift generator is still actively maintained?
 
 Please use `swift5` generator because Swift 4.x is deprecated.
+Give a try to `swift6` generator which is currently in beta.
 
 ### How do I implement bearer token authentication with URLSession on the Swift 5 API client?
 
