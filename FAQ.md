@@ -317,7 +317,7 @@ mvn integration-test
 
 Please use `swift5` generator because Swift 4.x is deprecated.
 
-### How do I implement bearer token authentication with URLSession on the Swift API client?
+### How do I implement bearer token authentication with URLSession on the Swift 5 API client?
 
 <details>
   <summary>First you subclass RequestBuilderFactory</summary>
@@ -478,7 +478,7 @@ The name `PetstoreClientAPI.requestBuilderFactory` will change depending on your
 
 
 
-### How do I implement bearer token authentication with Alamofire on the Swift API client?
+### How do I implement bearer token authentication with Alamofire on the Swift 5 API client?
 
 <details>
   <summary>First you subclass RequestBuilderFactory</summary>
