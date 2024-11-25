@@ -33,13 +33,7 @@ Thank you in advance for your sponsorship to help move the project forward.
 Yes, please join our [Slack workspace](https://join.slack.com/t/openapi-generator/shared_invite/zt-12jxxd7p2-XUeQM~4pzsU9x~eGLQqX2g) and here is the [code of conduct](https://github.com/OpenAPITools/openapi-generator/blob/master/CODE_OF_CONDUCT.md) covering this project including the chat room. 
 
 
-### How long does it take to release a stable version (e.g. 3.0.5 => 3.0.6)?
-
-For patch release (e.g. 3.0.5 to 3.0.6), we plan to do it on a monthly basis. 
-
-For minor release (e.g. 3.1.6 to 3.2.0), we plan to do it on a bi-monthly basis.
-
-For major releases (e.g. 3.3.6 to 4.0.0), we plan to do it on a yearly basis.
+### Can you explain how the releases are versioned?
 
 Patch releases will not contain breaking changes.
 
