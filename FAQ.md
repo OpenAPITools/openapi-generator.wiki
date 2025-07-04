@@ -30,7 +30,7 @@ Thank you in advance for your sponsorship to help move the project forward.
 
 ### Is there a chat room to discuss OpenAPI Generator?
 
-Yes, please join our [Slack workspace](https://join.slack.com/t/openapi-generator/shared_invite/zt-2wmkn4s8g-n19PJ99Y6Vei74WMUIehQA) and here is the [code of conduct](https://github.com/OpenAPITools/openapi-generator/blob/master/CODE_OF_CONDUCT.md) covering this project including the chat room. 
+Yes, please join our [Slack workspace](https://join.slack.com/t/openapi-generator/shared_invite/zt-38mcfd9x2-DuLqQ_x1BPnjRSSShrcmPA) and here is the [code of conduct](https://github.com/OpenAPITools/openapi-generator/blob/master/CODE_OF_CONDUCT.md) covering this project including the chat room. 
 
 
 ### Can you explain how the releases are versioned?
