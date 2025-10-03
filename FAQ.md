@@ -154,7 +154,15 @@ To test your OpenAPI/Swagger spec with the latest master to confirm whether the 
 
 - [Docker image](https://hub.docker.com/r/openapitools/openapi-generator-cli) for latest openapi-generator-cli: `docker pull openapitools/openapi-generator-cli:latest`
 - [Docker image](https://hub.docker.com/r/openapitools/openapi-generator-online) for latest openapi-generator-online: `docker pull openapitools/openapi-generator-online:latest`
-- Download the latest snapshot version of openapi-generator-cli JAR: https://oss.sonatype.org/content/repositories/snapshots/org/openapitools/openapi-generator-cli/
+- Download the latest snapshot version of openapi-generator-cli JAR: 
+
+The URL to the snapshot version can be found in the published snapshots in the build log of the [Publish to Maven Central Github workflow](https://github.com/OpenAPITools/openapi-generator/actions/workflows/maven-release.yml) in OpenAPI Generator repo, e.g.
+
+```
+[INFO] Uploading to central: https://central.sonatype.com/repository/maven-snapshots/org/openapitools/openapi-generator-cli/7.17.0-SNAPSHOT/openapi-generator-cli-7.17.0-20251003.020930-8.jar
+```
+
+
 - Build the project locally
 
   1. `git clone https://github.com/OpenAPITools/openapi-generator`
