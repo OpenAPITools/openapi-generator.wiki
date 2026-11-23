@@ -8,10 +8,7 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 
 | *CI* | *Config* |
 |------|----------|
-| Travis | [.travis.yml](https://github.com/openapitools/openapi-generator/blob/master/.travis.yml) |
-| AppVeyor | [appveyor.yml](https://github.com/openapitools/openapi-generator/blob/master/appveyor.yml) |
-| CircleCI | [circle.yml](https://github.com/openapitools/openapi-generator/blob/master/circle.yml) | 
-| bitrise.io | [bitrise.yml](https://github.com/openapitools/openapi-generator/blob/master/CI/bitrise.yml) |
+| CircleCI | [circle.yml](https://github.com/openapitools/openapi-generator/blob/master/.circleci/config.yml) 
 | Github Actions | [workflows](https://github.com/OpenAPITools/openapi-generator/tree/master/.github/workflows) | 
 
 ## How to add integration tests for new Petstore samples?
